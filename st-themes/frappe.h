@@ -1,36 +1,31 @@
+/* Catppuccin_BEGIN */
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
 	/* 8 normal colors */
-	"#51576D",
-	"#E78284",
-	"#A6D189",
-	"#E5C890",
-	"#8CAAEE",
-	"#F4B8E4",
-	"#81C8BE",
-	"#B5BFE2",
+	[0] = "#51576D",
+	[1] = "#E78284",
+	[2] = "#A6D189",
+	[3] = "#E5C890",
+	[4] = "#8CAAEE",
+	[5] = "#F4B8E4",
+	[6] = "#81C8BE",
+	[7] = "#B5BFE2",
 
-	/* 8 bright colors */
-	"#626880",
-	"#E78284",
-	"#A6D189",
-	"#E5C890",
-	"#8CAAEE",
-	"#F4B8E4",
-	"#81C8BE",
-	"#A5ADCE",
+  /* 8 bright colors */
+	[8]  = "#626880",
+	[9]  = "#E78284",
+	[10] = "#A6D189",
+	[11] = "#E5C890",
+	[12] = "#8CAAEE",
+	[13] = "#F4B8E4",
+	[14] = "#81C8BE",
+	[15] = "#A5ADCE",
 
-[256] = "#C6D0F5", /* default foreground colour */
-[257] = "#303446", /* default background colour */
-[258] = "#F2D5CF", /*575268*/
+  [255] = 0,
 
+	[256] = "#F2D5CF", /* 256 -> cursor */    
+	[257] = "#F2D5CF", /* 257 -> rev cursor*/ 
+	[258] = "#303446", /* 258 -> bg */        
+	[259] = "#C6D0F5", /* 259 -> fg */        
 };
-
-
-/*
- * foreground, background, cursor, reverse cursor
- */
-unsigned int defaultfg = 256;
-unsigned int defaultbg = 257;
-unsigned int defaultcs = 258;
-static unsigned int defaultrcs = 258;
+/* Catppuccin_END */

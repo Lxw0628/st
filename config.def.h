@@ -5,11 +5,11 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "Maple Mono SC NF:size=13:antialias=true:autohint=true";
+static char *font = "Maple Mono SC NF:size=14:antialias=true:autohint=true";
 #if FONT2_PATCH
 /* Spare fonts */
 static char *font2[] = {
-	"FiraCode Nerd Font:size=13:antialias=true:autohint=true",
+	"FiraCode Nerd Font:size=14:antialias=true:autohint=true",
 /*	"Hack Nerd Font Mono:pixelsize=11:antialias=true:autohint=true", */
 };
 #endif // FONT2_PATCH
@@ -161,43 +161,40 @@ float alphaUnfocused = 0.9;
 #endif // ALPHA_FOCUS_HIGHLIGHT_PATCH
 #endif // ALPHA_PATCH
 
+/* Catppuccin_BEGIN */
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
-    /* 8 normal colors */
-    [0] = "#45475A", /* black   */
-    [1] = "#F38BA8", /* red     */
-    [2] = "#A6E3A1", /* green   */
-    [3] = "#F9E2AF", /* yellow  */
-    [4] = "#89B4FA", /* blue    */
-    [5] = "#F5C2E7", /* magenta */
-    [6] = "#94E2D5", /* cyan    */
-    [7] = "#BAC2DE", /* white   */
+	/* 8 normal colors */
+	[0] = "#45475A",
+	[1] = "#F38BA8",
+	[2] = "#A6E3A1",
+	[3] = "#F9E2AF",
+	[4] = "#89B4FA",
+	[5] = "#F5C2E7",
+	[6] = "#94E2D5",
+	[7] = "#BAC2DE",
 
-    /* 8 bright colors */
-    [8]  = "#585B70",  /* black   */
-    [9]  = "#F38BA8",  /* red     */
-    [10] = "#A6E3A1", /* green   */
-    [11] = "#F9E2AF", /* yellow  */
-    [12] = "#89B4FA", /* blue    */
-    [13] = "#F5C2E7", /* magenta */
-    [14] = "#94E2D5", /* cyan    */
-    [15] = "#A6ADC8", /* white   */
+	/* 8 bright colors */
+	[8]  = "#585B70",
+	[9]  = "#F38BA8",
+	[10] = "#A6E3A1",
+	[11] = "#F9E2AF",
+	[12] = "#89B4FA",
+	[13] = "#F5C2E7",
+	[14] = "#94E2D5",
+	[15] = "#A6ADC8",
 
-	[255] = 0,
+  [255] = 0,
 
-	// "#add9e6", /* 256 -> cursor */
-	// "#555555", /* 257 -> rev cursor*/
- //  "#222436", /* 258 -> bg */
-	// "#c0caf5", /* 259 -> fg */
-	"#F5E0DC", /* 256 -> cursor */
-	"#F5E0DC", /* 257 -> rev cursor*/
-  "#1E1E2E", /* 258 -> bg */
-	"#CDD6F4", /* 259 -> fg */
+	[256] = "#F5E0DC", /* 256 -> cursor */   
+	[257] = "#F5E0DC", /* 257 -> rev cursor*/
+	[258] = "#1E1E2E", /* 258 -> bg */       
+	[259] = "#CDD6F4", /* 259 -> fg */       
 };
+/* Catppuccin_END */
 
 
 /*
- * Default colors (colorname index)
  * foreground, background, cursor, reverse cursor
  */
 #if ALPHA_PATCH && ALPHA_FOCUS_HIGHLIGHT_PATCH
